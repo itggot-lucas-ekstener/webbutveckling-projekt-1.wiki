@@ -1,3 +1,16 @@
+## 2018-10-04
+
+### Vad gick bra?
+Vi har kommit en bra bit på våran startsida och kodat mycket. 
+
+### Vad hade vi för problem?
+Att komma ihåg allt och vad alla olika kommandon gör. 
+
+### Vad ska vi göra nästa vecka?
+Fortsätta koda och utveckla sidan.  
+
+
+
 ## 2018-09-20
 
 ### Vad gick bra?
