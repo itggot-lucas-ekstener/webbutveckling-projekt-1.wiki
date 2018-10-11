@@ -1,3 +1,16 @@
+## 2018-10-10
+
+### Vad gick bra?
+Sidan blev mycket snyggare än innan och börjar se ut som en riktig sida. 
+
+### Vad hade vi för problem?
+Bilderna, github och layout då vi ändrade den.  
+
+### Vad ska vi göra nästa vecka? 
+Fortsätta, börja med de två andra sidorna.
+
+
+
 ## 2018-10-04
 
 ### Vad gick bra?
