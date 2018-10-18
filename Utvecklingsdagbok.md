@@ -1,13 +1,13 @@
 ## 2018-10-18
 
 ### Vad gick bra?
-Vi blev färdiga med alla våra tre sidor
+Vi blev färdiga med alla våra tre sidor.
 
 ### Vad hade vi för problem?
-Att fixa länkarna i listan på facts sidan.
+Att fixa länkarna i listan på facts sidan och att css inte fungerar som vi ville 
 
 ### Vad ska vi göra nästa vecka?
-Jobba med feedback som vi kanske får på vår sida. 
+Jobba med feedback som vi kanske får på vår sida eller börja på något nytt projekt.
 
 
 ## 2018-10-10
